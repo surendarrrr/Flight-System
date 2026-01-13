@@ -1,0 +1,1 @@
+This project is a backend RESTful API built using Spring Boot to manage a complete flight management system. It supports operations such as creating, updating, assigning, and retrieving flights, passengers, schedules, seats, airlines, and flight staff.
